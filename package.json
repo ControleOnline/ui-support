@@ -1,6 +1,6 @@
 {
   "name": "@controleonline/ui-support",
-  "version": "1.0.22",
+  "version": "1.0.24",
   "author": "ControleOnline",
   "description": "ControleOnline support Quasar UI Component",
   "license": "MIT",
@@ -18,6 +18,7 @@
   "dependencies": {
     "@controleonline/ui-common": "1.2.87",
     "@controleonline/ui-default": "1.0.272",
-    "@controleonline/ui-layout": "1.0.15"
+    "@controleonline/ui-layout": "1.0.15",
+    "@controleonline/ui-tasks": "1.1.68"
   }
 }
